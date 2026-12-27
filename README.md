@@ -39,16 +39,13 @@ My background combines International Relations studies, hands-on operational exp
 
 ## Featured Projects
 
-### 01. PURA VIDA – Resort Expansion
-Project coordination, planning, budgeting, procurement and operational management.
-
-### 02. Supply Chain Management
+### 01. Supply Chain Management
 Inventory management, supplier evaluation, procurement and demand forecasting.
 
-### 03. Lean Six Sigma – DMAIC
+### 02. Lean Six Sigma – DMAIC
 Process improvement, root cause analysis and KPI monitoring.
 
-### 04. Agile Project Management
+### 03. Agile Project Management
 Scrum methodology, sprint planning, backlog management and Kanban.
 
 ---
